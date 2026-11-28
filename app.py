@@ -620,6 +620,7 @@ def run_demo(
     interface.queue(max_size=10, default_concurrency_limit=1).launch(
         server_name=server_name,
         server_port=server_port,
+        share=False,
         show_error=show_error,
         i18n=I18N,
         theme=_APP_THEME,

@@ -282,6 +282,7 @@ def run_demo(server_name: str = "localhost", server_port: int = 7860, show_error
     interface.queue(max_size=10, default_concurrency_limit=1).launch(
         server_name=server_name,
         server_port=server_port,
+        share=False,
         show_error=show_error,
         theme=_APP_THEME,
         css=_CUSTOM_CSS,
